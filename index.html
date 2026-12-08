@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="es-NI">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clínica Seniors | Atención médica para toda la familia en Managua</title>
+  <meta name="description" content="Clínica Seniors en Managua: medicina general, geriatría, 13 especialidades, laboratorio, ultrasonido, electrocardiograma y farmacia. Atención cercana desde la infancia hasta el adulto mayor.">
+  <meta name="theme-color" content="#1E7C87">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Clínica Seniors | Un nuevo concepto en salud">
+  <meta property="og:description" content="Consultas, especialistas, laboratorio, ultrasonido y farmacia en un mismo lugar, en Managua.">
+  <meta property="og:image" content="assets/img/fachada.webp">
+  <meta property="og:locale" content="es_NI">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Petrona:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalClinic",
+    "name": "Clínica Seniors",
+    "slogan": "Un nuevo concepto en salud",
+    "image": "assets/img/fachada.webp",
+    "telephone": "+505 2222 3467",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "De Tica Bus ½ cuadra al norte",
+      "addressLocality": "Managua",
+      "addressCountry": "NI"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 12.1443236, "longitude": -86.280556 },
+    "medicalSpecialty": ["Geriatric", "PrimaryCare", "Gynecologic", "Urologic", "Dermatology", "Otolaryngologic", "Psychiatric", "Radiography"],
+    "sameAs": ["https://www.facebook.com/seniorsnuevoconcepto/about", "https://www.instagram.com/clinicaseniors/"]
+  }
+  </script>
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<!-- ============ Animación de entrada ============ -->
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro__stage">
+    <svg class="intro__ecg" viewBox="0 0 1200 200" preserveAspectRatio="none">
+      <path d="M0 120 H430 L460 120 L480 70 L500 150 L520 20 L545 185 L565 100 L585 120 H1200" />
+    </svg>
+    <div class="intro__logo">
+      <img class="l1" src="assets/img/logo-l1.png" alt="">
+      <img class="l2" src="assets/img/logo-l2.png" alt="">
+      <img class="l3" src="assets/img/logo-l3.png" alt="">
+      <img class="l4" src="assets/img/logo-l4.png" alt="">
+    </div>
+  </div>
+</div>
+
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<!-- ============ Iconos ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-stethoscope" viewBox="0 0 24 24"><path d="M5 3v5a5 5 0 0 0 10 0V3"/><path d="M10 13v2a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="11" r="2"/><path d="M4 3h2M14 3h2"/></symbol>
+    <symbol id="i-family" viewBox="0 0 24 24"><circle cx="7" cy="5" r="2"/><circle cx="17" cy="5" r="2"/><circle cx="12" cy="11" r="1.6"/><path d="M4 21v-7a3 3 0 0 1 6 0v7M14 21v-7a3 3 0 0 1 6 0v7M10.5 21v-4a1.5 1.5 0 0 1 3 0v4"/></symbol>
+    <symbol id="i-organs" viewBox="0 0 24 24"><path d="M12 4v7"/><path d="M12 11c-1 2-3 2-4 1"/><path d="M12 11c1 2 3 2 4 1"/><path d="M8 6C5 6 3 9 3 13s1 7 4 7 3-3 3-6"/><path d="M16 6c3 0 5 3 5 7s-1 7-4 7-3-3-3-6"/></symbol>
+    <symbol id="i-cane" viewBox="0 0 24 24"><circle cx="11" cy="4" r="2"/><path d="M11 7l-2 6 3 3v5M9 13l-2 8M11 8l4 3"/><path d="M15 11v10M15 11c0-2 3-2 3 0"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/><path d="M9 14h6M12 11v6"/></symbol>
+    <symbol id="i-apple" viewBox="0 0 24 24"><path d="M12 7c-2-1.5-7-1-7 5 0 5 3 9 5 9 1 0 1.3-.5 2-.5s1 .5 2 .5c2 0 5-4 5-9 0-6-5-6.5-7-5z"/><path d="M12 7c0-2 1-4 3-4"/></symbol>
+    <symbol id="i-physio" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><path d="M6 9l6 1 6-1M12 10v5l-3 6M12 15l3 6"/><path d="M3 9h2M19 9h2"/></symbol>
+    <symbol id="i-female" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M12 14v7M9 18h6"/></symbol>
+    <symbol id="i-kidney" viewBox="0 0 24 24"><path d="M9 4C5 4 3 8 3 12s2 8 6 8c2 0 3-2 2-4s-2-2-2-4 1-2 2-4-0-4-2-4z"/><path d="M15 4c4 0 6 4 6 8s-2 8-6 8c-2 0-3-2-2-4s2-2 2-4-1-2-2-4 0-4 2-4z"/></symbol>
+    <symbol id="i-skin" viewBox="0 0 24 24"><path d="M3 8c3-2 6 2 9 0s6-2 9 0M3 14c3-2 6 2 9 0s6-2 9 0"/><circle cx="8" cy="11" r=".8"/><circle cx="16" cy="17" r=".8"/></symbol>
+    <symbol id="i-ear" viewBox="0 0 24 24"><path d="M7 9a5 5 0 0 1 10 0c0 3-3 4-3 7a3 3 0 0 1-6 0"/><path d="M10 9a2 2 0 0 1 4 0c0 1.5-2 2-2 3"/></symbol>
+    <symbol id="i-mind" viewBox="0 0 24 24"><path d="M9 21v-3H6a2 2 0 0 1-2-2v-3l-2-1 2-3a8 8 0 0 1 16 1c0 3-2 5-4 6v5"/><path d="M10 8c1-1 3-1 4 0s0 3-2 3"/></symbol>
+    <symbol id="i-scan" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M12 6v12M9 8h6M8 11h8M8 14h8M9 17h6"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/><path d="M7 15h10"/></symbol>
+    <symbol id="i-ultrasound" viewBox="0 0 24 24"><path d="M4 18a11 11 0 0 1 16 0"/><path d="M7 15a7 7 0 0 1 10 0"/><path d="M10 12a3 3 0 0 1 4 0"/><path d="M12 3v6"/></symbol>
+    <symbol id="i-ecg" viewBox="0 0 24 24"><path d="M2 12h5l2-5 3 10 2-7 1 2h7"/></symbol>
+    <symbol id="i-pressure" viewBox="0 0 24 24"><circle cx="12" cy="13" r="7"/><path d="M12 13l3-3M12 3v3"/><path d="M9 3h6"/></symbol>
+    <symbol id="i-pill" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="8" rx="4" transform="rotate(-45 12 12)"/><path d="M9 9l6 6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h2M14 14h2M8 17h2"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/></symbol>
+    <symbol id="i-hands" viewBox="0 0 24 24"><path d="M3 14l4-1 5 2h3a1.5 1.5 0 0 1 0 3h-4"/><path d="M3 20l4-1 6 1 8-5a1.6 1.6 0 0 0-2-2.5L15 15"/><path d="M12 10s-4-2.4-4-5a2 2 0 0 1 4-1 2 2 0 0 1 4 1c0 2.6-4 5-4 5z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.8z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 1c-1.3-.5-2.4-1.6-2.9-2.9l1-1-1-2z"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============ Barra superior ============ -->
+<div class="topbar">
+  <div class="wrap topbar__in">
+    <a class="topbar__item" href="#" data-link="mapa" target="_blank" rel="noopener">
+      <svg class="ic"><use href="#i-pin"/></svg><span class="hide-sm">De Tica Bus ½ c. al norte, Managua</span><span class="show-sm">Cómo llegar</span>
+    </a>
+    <div class="topbar__right">
+      <a class="topbar__item" href="tel:+50522223467"><svg class="ic"><use href="#i-phone"/></svg>(505) 2222 3467</a>
+      <a class="topbar__item" href="#" data-link="facebook" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ic"><use href="#i-facebook"/></svg></a>
+      <a class="topbar__item" href="#" data-link="instagram" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic"><use href="#i-instagram"/></svg></a>
+    </div>
+  </div>
+</div>
+
+<!-- ============ Encabezado ============ -->
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <a class="brand" href="#inicio" aria-label="Clínica Seniors, inicio">
+      <img src="assets/img/logo.png" alt="Seniors, un nuevo concepto en salud" width="679" height="236">
+    </a>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#nosotros">Nosotros</a>
+      <a href="#especialidades">Especialidades</a>
+      <a href="#diagnostico">Diagnóstico y farmacia</a>
+      <a href="#testimonios">Testimonios</a>
+      <a href="#contacto">Contacto</a>
+      <a class="btn btn--primary nav__cta-mobile" href="#" data-wa="Hola, quisiera agendar una cita en Clínica Seniors.">Agendar cita</a>
+    </nav>
+    <a class="btn btn--primary header__cta" href="#" data-wa="Hola, quisiera agendar una cita en Clínica Seniors.">
+      <svg class="ic"><use href="#i-whatsapp"/></svg>Agendar cita
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">
+      <svg class="ic"><use href="#i-menu"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <!-- ============ Hero ============ -->
+  <section class="hero" id="inicio">
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <p class="hero__kicker">Clínica familiar y geriátrica en Managua</p>
+        <h1>Cuidamos tu salud en cada etapa de la vida.</h1>
+        <p class="hero__lead">Consultas, 13 especialidades, laboratorio, ultrasonido y farmacia en un mismo lugar. Atendemos a niños, adultos y, con especial dedicación, a nuestros adultos mayores.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary btn--lg" href="#" data-wa="Hola, quisiera agendar una cita en Clínica Seniors.">
+            <svg class="ic"><use href="#i-whatsapp"/></svg>Agendar por WhatsApp
+          </a>
+          <a class="btn btn--ghost btn--lg" href="#especialidades">Ver especialidades</a>
+        </div>
+        <ul class="hero__facts">
+          <li><svg class="ic"><use href="#i-stethoscope"/></svg>Médicos generales y especialistas</li>
+          <li><svg class="ic"><use href="#i-flask"/></svg>Laboratorio y ultrasonido en la clínica</li>
+          <li><svg class="ic"><use href="#i-pill"/></svg>Farmacia dentro de la clínica</li>
+        </ul>
+      </div>
+      <figure class="hero__media">
+        <img src="assets/img/fachada.webp" alt="Fachada de Clínica Seniors en Managua" width="1536" height="1024" fetchpriority="high">
+        <figcaption class="hero__badge">
+          <span class="hero__badge-ic"><svg class="ic"><use href="#i-pin"/></svg></span>
+          <span><strong>Visítanos</strong>De Tica Bus ½ cuadra al norte</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <!-- Línea de vida: el elemento característico de la marca -->
+    <div class="lifeline" aria-label="Atendemos desde la infancia hasta el adulto mayor">
+      <svg class="lifeline__svg" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true">
+        <path class="lifeline__path" d="M0 90 H180 l14 -30 l14 55 l14 -80 l16 90 l12 -35 H470 l14 -30 l14 55 l14 -80 l16 90 l12 -35 H760 l14 -30 l14 55 l14 -80 l16 90 l12 -35 H1050 l14 -30 l14 55 l14 -80 l16 90 l12 -35 H1440"/>
+      </svg>
+      <ol class="wrap lifeline__stages">
+        <li>Infancia</li>
+        <li>Niñez</li>
+        <li>Juventud</li>
+        <li>Adultez</li>
+        <li>Adulto mayor</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ Accesos rápidos ============ -->
+  <section class="quick" aria-label="Accesos rápidos">
+    <div class="wrap quick__grid">
+      <a class="quick__item" href="#" data-wa="Hola, quisiera agendar una cita en Clínica Seniors.">
+        <svg class="ic"><use href="#i-calendar"/></svg>
+        <span><strong>Agendar una cita</strong>Te respondemos por WhatsApp</span>
+      </a>
+      <a class="quick__item" href="#diagnostico">
+        <svg class="ic"><use href="#i-flask"/></svg>
+        <span><strong>Exámenes y ultrasonidos</strong>Laboratorio en la clínica</span>
+      </a>
+      <a class="quick__item" href="tel:+50522223467">
+        <svg class="ic"><use href="#i-phone"/></svg>
+        <span><strong>Llamar a la clínica</strong>(505) 2222 3467</span>
+      </a>
+      <a class="quick__item" href="#" data-link="mapa" target="_blank" rel="noopener">
+        <svg class="ic"><use href="#i-pin"/></svg>
+        <span><strong>Cómo llegar</strong>Abrir en Google Maps</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ Nosotros ============ -->
+  <section class="about section" id="nosotros">
+    <div class="wrap about__grid">
+      <div class="about__media reveal">
+        <img src="assets/img/consulta.webp" alt="Doctora conversando con una pareja de adultos mayores en Clínica Seniors" width="1024" height="1024" loading="lazy">
+      </div>
+      <div class="about__text reveal">
+        <h2>Un espacio de salud cercano, humano y profesional</h2>
+        <p class="lead">En Clínica Seniors brindamos atención médica de calidad en cada etapa de la vida, desde la infancia hasta el adulto mayor.</p>
+        <p>Queremos que cada miembro de tu familia encuentre aquí a un médico que lo conozca, lo escuche y le explique. Nuestro equipo de profesionales trabaja de forma coordinada para cuidar tu bienestar y tu calidad de vida, no solo para tratar una enfermedad.</p>
+        <ul class="values">
+          <li>
+            <span class="values__ic values__ic--lilac"><svg class="ic"><use href="#i-heart"/></svg></span>
+            <div><strong>Cercano</strong><span>Te atendemos con tiempo y por tu nombre.</span></div>
+          </li>
+          <li>
+            <span class="values__ic values__ic--amber"><svg class="ic"><use href="#i-hands"/></svg></span>
+            <div><strong>Humano</strong><span>Incluimos a la familia y a quien cuida al paciente.</span></div>
+          </li>
+          <li>
+            <span class="values__ic values__ic--aqua"><svg class="ic"><use href="#i-shield"/></svg></span>
+            <div><strong>Profesional</strong><span>Especialistas capacitados y diagnóstico en el mismo lugar.</span></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Especialidades ============ -->
+  <section class="specs section section--mist" id="especialidades">
+    <div class="wrap">
+      <div class="section__head section__head--split">
+        <div>
+          <h2>Especialidades médicas</h2>
+          <p>Trece áreas de atención para que toda la familia se atienda en un solo lugar.</p>
+        </div>
+        <div class="specs__tools">
+          <label class="search">
+            <svg class="ic"><use href="#i-search"/></svg>
+            <span class="sr-only">Buscar especialidad</span>
+            <input type="search" id="specSearch" placeholder="Especialidad o síntoma, ej. presión" autocomplete="off">
+          </label>
+        </div>
+      </div>
+      <div class="chips" role="tablist" aria-label="Filtrar especialidades" id="specFilters"></div>
+      <div class="specs__list" id="specList" aria-live="polite"></div>
+      <p class="specs__empty" id="specEmpty" hidden>No encontramos esa especialidad. Escríbenos por WhatsApp y te orientamos con el médico indicado.</p>
+    </div>
+  </section>
+
+  <!-- ============ Diagnóstico y farmacia ============ -->
+  <section class="diag section" id="diagnostico">
+    <div class="wrap diag__grid">
+      <div class="diag__intro reveal">
+        <h2>Diagnóstico y farmacia en la misma visita</h2>
+        <p>Te hacemos los exámenes que indica tu médico sin que tengas que ir a otro lugar, y sales con tu tratamiento desde nuestra farmacia.</p>
+        <a class="btn btn--light" href="#" data-wa="Hola, quisiera información sobre exámenes de laboratorio y ultrasonido.">
+          <svg class="ic"><use href="#i-whatsapp"/></svg>Consultar exámenes
+        </a>
+      </div>
+      <ul class="diag__list" id="diagList"></ul>
+      <div class="pharmacy reveal">
+        <span class="pharmacy__ic"><svg class="ic"><use href="#i-pill"/></svg></span>
+        <div>
+          <h3>Farmacia Seniors</h3>
+          <p>Medicamentos de tu receta disponibles al salir de la consulta.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Atención integral ============ -->
+  <section class="care section" id="atencion">
+    <div class="wrap">
+      <div class="section__head">
+        <h2>Te acompañamos en todo el proceso</h2>
+        <p>Trabajamos de forma interdisciplinaria: no termina en la receta.</p>
+      </div>
+      <ol class="steps">
+        <li class="reveal"><span class="steps__n">1</span><h3>Educación en salud</h3><p>Te explicamos tu condición en palabras claras, a ti y a tu familia.</p></li>
+        <li class="reveal"><span class="steps__n">2</span><h3>Prevención</h3><p>Chequeos y controles para detectar a tiempo lo que se puede evitar.</p></li>
+        <li class="reveal"><span class="steps__n">3</span><h3>Tratamiento</h3><p>Diagnóstico preciso y un plan de tratamiento hecho a tu medida.</p></li>
+        <li class="reveal"><span class="steps__n">4</span><h3>Recuperación</h3><p>Seguimiento cercano hasta que vuelvas a sentirte bien.</p></li>
+        <li class="reveal"><span class="steps__n">5</span><h3>Rehabilitación</h3><p>Fisioterapia, nutrición y psicología para recuperar tu calidad de vida.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ Testimonios ============ -->
+  <section class="testi section section--mist" id="testimonios">
+    <div class="wrap testi__grid">
+      <div class="testi__media reveal">
+        <img src="assets/img/familia.webp" alt="Médico atendiendo a una familia de tres generaciones" width="928" height="1226" loading="lazy">
+      </div>
+      <div class="testi__body">
+        <h2>Lo que dicen las familias que nos visitan</h2>
+        <div class="slider" id="slider" aria-roledescription="carrusel">
+          <div class="slider__track" id="sliderTrack"></div>
+          <div class="slider__nav">
+            <button class="slider__btn" id="prevT" aria-label="Testimonio anterior"><svg class="ic"><use href="#i-left"/></svg></button>
+            <div class="slider__dots" id="sliderDots"></div>
+            <button class="slider__btn" id="nextT" aria-label="Testimonio siguiente"><svg class="ic"><use href="#i-right"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Llamado a la acción ============ -->
+  <section class="cta">
+    <div class="wrap cta__in">
+      <div>
+        <h2>¿Necesitas una consulta para ti o para alguien que cuidas?</h2>
+        <p>Escríbenos y te ayudamos a elegir el especialista y el horario.</p>
+      </div>
+      <div class="cta__actions">
+        <a class="btn btn--amber btn--lg" href="#" data-wa="Hola, quisiera agendar una cita en Clínica Seniors.">
+          <svg class="ic"><use href="#i-whatsapp"/></svg>Escribir por WhatsApp
+        </a>
+        <a class="btn btn--outline-light btn--lg" href="tel:+50522223467">
+          <svg class="ic"><use href="#i-phone"/></svg>Llamar
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Preguntas frecuentes ============ -->
+  <section class="faq section" id="preguntas">
+    <div class="wrap faq__grid">
+      <div class="section__head">
+        <h2>Preguntas frecuentes</h2>
+        <p>Si tu duda no está aquí, escríbenos por WhatsApp.</p>
+      </div>
+      <div class="faq__list">
+        <details>
+          <summary>¿Atienden solo a adultos mayores?<svg class="ic"><use href="#i-chev"/></svg></summary>
+          <p>No. Atendemos a toda la familia, desde la infancia hasta el adulto mayor. Contamos con geriatría para las necesidades propias de la tercera edad.</p>
+        </details>
+        <details>
+          <summary>¿Cómo agendo una cita?<svg class="ic"><use href="#i-chev"/></svg></summary>
+          <p>Escríbenos por WhatsApp al (505) 7742 1553 o llama al (505) 2222 3467. Te confirmamos el especialista, la fecha y la hora.</p>
+        </details>
+        <details>
+          <summary>¿Puedo hacerme exámenes el mismo día de la consulta?<svg class="ic"><use href="#i-chev"/></svg></summary>
+          <p>En la mayoría de los casos, sí. Tenemos laboratorio clínico, ultrasonido, electrocardiograma y Holter de presión arterial dentro de la clínica. Algunos exámenes requieren ayuno; te indicamos la preparación al agendar.</p>
+        </details>
+        <details>
+          <summary>¿Puedo acompañar a mi familiar durante la consulta?<svg class="ic"><use href="#i-chev"/></svg></summary>
+          <p>Sí. Creemos que la familia es parte del cuidado, especialmente con adultos mayores. Le explicamos el tratamiento también a quien cuida al paciente.</p>
+        </details>
+        <details>
+          <summary>¿Dónde están ubicados?<svg class="ic"><use href="#i-chev"/></svg></summary>
+          <p>De Tica Bus ½ cuadra al norte, Managua. Puedes <a href="#" data-link="mapa" target="_blank" rel="noopener">abrir la ubicación en Google Maps</a>.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Contacto ============ -->
+  <section class="contact section section--mist" id="contacto">
+    <div class="wrap contact__grid">
+      <div class="contact__info">
+        <h2>Agenda tu cita</h2>
+        <p>Completa tus datos y te enviaremos a WhatsApp con el mensaje listo para enviar.</p>
+        <form class="form" id="citaForm" novalidate>
+          <div class="form__row">
+            <label>Nombre del paciente
+              <input name="nombre" required autocomplete="name" placeholder="Ej. María López">
+            </label>
+            <label>Edad
+              <input name="edad" inputmode="numeric" placeholder="Ej. 68">
+            </label>
+          </div>
+          <label>Especialidad
+            <select name="especialidad" id="especialidadSelect">
+              <option value="">No sé, necesito orientación</option>
+            </select>
+          </label>
+          <label><span>Motivo de la consulta <span class="opt">(opcional)</span></span>
+            <textarea name="motivo" rows="3" placeholder="Cuéntanos brevemente qué necesitas"></textarea>
+          </label>
+          <p class="form__error" id="formError" role="alert" hidden>Escribe el nombre del paciente para continuar.</p>
+          <button class="btn btn--primary btn--lg btn--block" type="submit">
+            <svg class="ic"><use href="#i-whatsapp"/></svg>Enviar solicitud por WhatsApp
+          </button>
+        </form>
+      </div>
+      <div class="contact__side">
+        <div class="map">
+          <iframe title="Ubicación de Clínica Seniors en Google Maps" src="https://www.google.com/maps?q=12.1443236,-86.280556&z=17&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <ul class="contact__list">
+          <li><svg class="ic"><use href="#i-pin"/></svg><div><strong>Dirección</strong><a href="#" data-link="mapa" target="_blank" rel="noopener">De Tica Bus ½ cuadra al norte, Managua, Nicaragua</a></div></li>
+          <li><svg class="ic"><use href="#i-phone"/></svg><div><strong>Teléfono</strong><a href="tel:+50522223467">(505) 2222 3467</a></div></li>
+          <li><svg class="ic"><use href="#i-whatsapp"/></svg><div><strong>WhatsApp</strong><a href="#" data-wa="Hola, tengo una consulta para Clínica Seniors.">(505) 7742 1553</a></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ Pie ============ -->
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <img src="assets/img/logo.png" alt="Seniors, un nuevo concepto en salud" width="679" height="236" loading="lazy">
+      <p>Clínica familiar y geriátrica en Managua. Atención médica de calidad en cada etapa de la vida.</p>
+      <div class="footer__social">
+        <a href="#" data-link="facebook" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ic"><use href="#i-facebook"/></svg></a>
+        <a href="#" data-link="instagram" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic"><use href="#i-instagram"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h3>Clínica</h3>
+      <ul>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#atencion">Atención integral</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+        <li><a href="#preguntas">Preguntas frecuentes</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Servicios</h3>
+      <ul>
+        <li><a href="#especialidades">Especialidades médicas</a></li>
+        <li><a href="#diagnostico">Laboratorio y ultrasonido</a></li>
+        <li><a href="#diagnostico">Electrocardiograma y Holter</a></li>
+        <li><a href="#diagnostico">Farmacia</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Contacto</h3>
+      <ul>
+        <li><a href="tel:+50522223467">(505) 2222 3467</a></li>
+        <li><a href="#" data-wa="Hola, tengo una consulta para Clínica Seniors.">WhatsApp (505) 7742 1553</a></li>
+        <li><a href="#" data-link="mapa" target="_blank" rel="noopener">De Tica Bus ½ c. al norte, Managua</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer__bottom">
+    <p>© <span id="year">2026</span> Clínica Seniors. Un nuevo concepto en salud.</p>
+    <p>En caso de emergencia, acude al hospital más cercano.</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="#" data-wa="Hola, quisiera agendar una cita en Clínica Seniors." aria-label="Escribir por WhatsApp">
+  <svg class="ic"><use href="#i-whatsapp"/></svg>
+</a>
+<button class="to-top" id="toTop" aria-label="Volver arriba"><svg class="ic"><use href="#i-up"/></svg></button>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
